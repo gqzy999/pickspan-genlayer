@@ -1,0 +1,578 @@
+{
+  "chainId": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "sourceSha256": "aac74f9d6c225d515a69cbd9aed05d4cff9ce0a9f6b9509ef18212b7c5ee9011",
+  "owner": "0xde8ab4a889169f9d2c8bb3aed805671a32b56706",
+  "delegate": "0xb5faca6165488ad5134613cbf887174dc69bc97d",
+  "steps": {
+    "deployment": {
+      "method": "deploy",
+      "args": [],
+      "sender": "0xde8ab4a889169f9d2c8bb3aed805671a32b56706",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x36517b863b1b9e827e50e7e8f93195155f63f3f3e6f53cd2011123ec0eea09d4",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "address": "0xe5CA92560Ef1D21138e55400aBDD080E41065FdF",
+        "sourceVerified": true
+      },
+      "verified": true
+    },
+    "pattern1": {
+      "method": "inspect_draft",
+      "args": [
+        1,
+        "0xb5faca6165488ad5134613cbf887174dc69bc97d",
+        1,
+        "Raise shafts one and three.\nLift the second and fourth shafts."
+      ],
+      "sender": "0xde8ab4a889169f9d2c8bb3aed805671a32b56706",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x2ff2471ef56e6186867c83b3a825ce5e9b030e1952feba9c4121e2896860ff75",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "faults": [],
+        "instructions": [
+          "Raise shafts one and three.",
+          "Lift the second and fourth shafts."
+        ],
+        "key": "0xde8ab4a889169f9d2c8bb3aed805671a32b56706/1",
+        "limit": 1,
+        "mill": "0xb5faca6165488ad5134613cbf887174dc69bc97d",
+        "owner": "0xde8ab4a889169f9d2c8bb3aed805671a32b56706",
+        "plan": [
+          "1010",
+          "0101"
+        ],
+        "state": "READY"
+      },
+      "verified": true
+    },
+    "wrongMill": {
+      "method": "release",
+      "args": [
+        "0xde8ab4a889169f9d2c8bb3aed805671a32b56706/1",
+        "1010 0101"
+      ],
+      "sender": "0xde8ab4a889169f9d2c8bb3aed805671a32b56706",
+      "feeDeposit": "100000000000010352",
+      "hash": "0xaf9c7dbf9dc1051e12fad55ba5e20546e60ddacd47749ba411443c00ee222154",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "ERROR",
+      "error": "MILL_ONLY",
+      "readback": {
+        "faults": [],
+        "instructions": [
+          "Raise shafts one and three.",
+          "Lift the second and fourth shafts."
+        ],
+        "key": "0xde8ab4a889169f9d2c8bb3aed805671a32b56706/1",
+        "limit": 1,
+        "mill": "0xb5faca6165488ad5134613cbf887174dc69bc97d",
+        "owner": "0xde8ab4a889169f9d2c8bb3aed805671a32b56706",
+        "plan": [
+          "1010",
+          "0101"
+        ],
+        "state": "READY"
+      },
+      "verified": true
+    },
+    "approve": {
+      "method": "release",
+      "args": [
+        "0xde8ab4a889169f9d2c8bb3aed805671a32b56706/1",
+        "1010 0101"
+      ],
+      "sender": "0xb5faca6165488ad5134613cbf887174dc69bc97d",
+      "feeDeposit": "100000000000010352",
+      "hash": "0xd89860d21d4afeeffad2fbd77555d4bd6bacfa8c45d8d52e5d425821e41edda5",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "faults": [],
+        "instructions": [
+          "Raise shafts one and three.",
+          "Lift the second and fourth shafts."
+        ],
+        "key": "0xde8ab4a889169f9d2c8bb3aed805671a32b56706/1",
+        "limit": 1,
+        "mill": "0xb5faca6165488ad5134613cbf887174dc69bc97d",
+        "owner": "0xde8ab4a889169f9d2c8bb3aed805671a32b56706",
+        "plan": [
+          "1010",
+          "0101"
+        ],
+        "state": "RELEASED"
+      },
+      "verified": true
+    },
+    "pattern2": {
+      "method": "inspect_draft",
+      "args": [
+        2,
+        "0xb5faca6165488ad5134613cbf887174dc69bc97d",
+        1,
+        "Lift shafts one and four.\nLift shafts one and two.\nLift shafts two and three.\nLift shafts three and four."
+      ],
+      "sender": "0xde8ab4a889169f9d2c8bb3aed805671a32b56706",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x7665556edc7529e6b922c4ff661509f16bd917fa6b3f2107b0e5ee90a9b7fe5e",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "faults": [
+          {
+            "axis": "pick",
+            "length": 2,
+            "lifted": "0",
+            "line": 1,
+            "start": 2,
+            "wraps": false
+          },
+          {
+            "axis": "pick",
+            "length": 2,
+            "lifted": "1",
+            "line": 1,
+            "start": 4,
+            "wraps": true
+          },
+          {
+            "axis": "pick",
+            "length": 2,
+            "lifted": "1",
+            "line": 2,
+            "start": 1,
+            "wraps": false
+          },
+          {
+            "axis": "pick",
+            "length": 2,
+            "lifted": "0",
+            "line": 2,
+            "start": 3,
+            "wraps": false
+          },
+          {
+            "axis": "pick",
+            "length": 2,
+            "lifted": "1",
+            "line": 3,
+            "start": 2,
+            "wraps": false
+          },
+          {
+            "axis": "pick",
+            "length": 2,
+            "lifted": "0",
+            "line": 3,
+            "start": 4,
+            "wraps": true
+          },
+          {
+            "axis": "pick",
+            "length": 2,
+            "lifted": "0",
+            "line": 4,
+            "start": 1,
+            "wraps": false
+          },
+          {
+            "axis": "pick",
+            "length": 2,
+            "lifted": "1",
+            "line": 4,
+            "start": 3,
+            "wraps": false
+          },
+          {
+            "axis": "end",
+            "length": 2,
+            "lifted": "1",
+            "line": 1,
+            "start": 1,
+            "wraps": false
+          },
+          {
+            "axis": "end",
+            "length": 2,
+            "lifted": "0",
+            "line": 1,
+            "start": 3,
+            "wraps": false
+          },
+          {
+            "axis": "end",
+            "length": 2,
+            "lifted": "1",
+            "line": 2,
+            "start": 2,
+            "wraps": false
+          },
+          {
+            "axis": "end",
+            "length": 2,
+            "lifted": "0",
+            "line": 2,
+            "start": 4,
+            "wraps": true
+          },
+          {
+            "axis": "end",
+            "length": 2,
+            "lifted": "0",
+            "line": 3,
+            "start": 1,
+            "wraps": false
+          },
+          {
+            "axis": "end",
+            "length": 2,
+            "lifted": "1",
+            "line": 3,
+            "start": 3,
+            "wraps": false
+          },
+          {
+            "axis": "end",
+            "length": 2,
+            "lifted": "0",
+            "line": 4,
+            "start": 2,
+            "wraps": false
+          },
+          {
+            "axis": "end",
+            "length": 2,
+            "lifted": "1",
+            "line": 4,
+            "start": 4,
+            "wraps": true
+          }
+        ],
+        "instructions": [
+          "Lift shafts one and four.",
+          "Lift shafts one and two.",
+          "Lift shafts two and three.",
+          "Lift shafts three and four."
+        ],
+        "key": "0xde8ab4a889169f9d2c8bb3aed805671a32b56706/2",
+        "limit": 1,
+        "mill": "0xb5faca6165488ad5134613cbf887174dc69bc97d",
+        "owner": "0xde8ab4a889169f9d2c8bb3aed805671a32b56706",
+        "plan": [
+          "1001",
+          "1100",
+          "0110",
+          "0011"
+        ],
+        "state": "BLOCKED"
+      },
+      "verified": true
+    },
+    "blocked": {
+      "method": "release",
+      "args": [
+        "0xde8ab4a889169f9d2c8bb3aed805671a32b56706/2",
+        "1001 1100 0110 0011"
+      ],
+      "sender": "0xb5faca6165488ad5134613cbf887174dc69bc97d",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x242a9862c30b434e7d272e8ca076bbb3409c3161b4f52204f7f0dd723d7c7cca",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "ERROR",
+      "error": "NOT_READY",
+      "readback": {
+        "faults": [
+          {
+            "axis": "pick",
+            "length": 2,
+            "lifted": "0",
+            "line": 1,
+            "start": 2,
+            "wraps": false
+          },
+          {
+            "axis": "pick",
+            "length": 2,
+            "lifted": "1",
+            "line": 1,
+            "start": 4,
+            "wraps": true
+          },
+          {
+            "axis": "pick",
+            "length": 2,
+            "lifted": "1",
+            "line": 2,
+            "start": 1,
+            "wraps": false
+          },
+          {
+            "axis": "pick",
+            "length": 2,
+            "lifted": "0",
+            "line": 2,
+            "start": 3,
+            "wraps": false
+          },
+          {
+            "axis": "pick",
+            "length": 2,
+            "lifted": "1",
+            "line": 3,
+            "start": 2,
+            "wraps": false
+          },
+          {
+            "axis": "pick",
+            "length": 2,
+            "lifted": "0",
+            "line": 3,
+            "start": 4,
+            "wraps": true
+          },
+          {
+            "axis": "pick",
+            "length": 2,
+            "lifted": "0",
+            "line": 4,
+            "start": 1,
+            "wraps": false
+          },
+          {
+            "axis": "pick",
+            "length": 2,
+            "lifted": "1",
+            "line": 4,
+            "start": 3,
+            "wraps": false
+          },
+          {
+            "axis": "end",
+            "length": 2,
+            "lifted": "1",
+            "line": 1,
+            "start": 1,
+            "wraps": false
+          },
+          {
+            "axis": "end",
+            "length": 2,
+            "lifted": "0",
+            "line": 1,
+            "start": 3,
+            "wraps": false
+          },
+          {
+            "axis": "end",
+            "length": 2,
+            "lifted": "1",
+            "line": 2,
+            "start": 2,
+            "wraps": false
+          },
+          {
+            "axis": "end",
+            "length": 2,
+            "lifted": "0",
+            "line": 2,
+            "start": 4,
+            "wraps": true
+          },
+          {
+            "axis": "end",
+            "length": 2,
+            "lifted": "0",
+            "line": 3,
+            "start": 1,
+            "wraps": false
+          },
+          {
+            "axis": "end",
+            "length": 2,
+            "lifted": "1",
+            "line": 3,
+            "start": 3,
+            "wraps": false
+          },
+          {
+            "axis": "end",
+            "length": 2,
+            "lifted": "0",
+            "line": 4,
+            "start": 2,
+            "wraps": false
+          },
+          {
+            "axis": "end",
+            "length": 2,
+            "lifted": "1",
+            "line": 4,
+            "start": 4,
+            "wraps": true
+          }
+        ],
+        "instructions": [
+          "Lift shafts one and four.",
+          "Lift shafts one and two.",
+          "Lift shafts two and three.",
+          "Lift shafts three and four."
+        ],
+        "key": "0xde8ab4a889169f9d2c8bb3aed805671a32b56706/2",
+        "limit": 1,
+        "mill": "0xb5faca6165488ad5134613cbf887174dc69bc97d",
+        "owner": "0xde8ab4a889169f9d2c8bb3aed805671a32b56706",
+        "plan": [
+          "1001",
+          "1100",
+          "0110",
+          "0011"
+        ],
+        "state": "BLOCKED"
+      },
+      "verified": true
+    },
+    "pattern3": {
+      "method": "inspect_draft",
+      "args": [
+        3,
+        "0xb5faca6165488ad5134613cbf887174dc69bc97d",
+        2,
+        "Lift shafts one and four.\nLift shafts one and two.\nLift shafts two and three.\nLift shafts three and four."
+      ],
+      "sender": "0xde8ab4a889169f9d2c8bb3aed805671a32b56706",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x8a31273c9306ab33659eb0323928aadfcd71c77ed5b9ebdb9957bbff536dbbf2",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "faults": [],
+        "instructions": [
+          "Lift shafts one and four.",
+          "Lift shafts one and two.",
+          "Lift shafts two and three.",
+          "Lift shafts three and four."
+        ],
+        "key": "0xde8ab4a889169f9d2c8bb3aed805671a32b56706/3",
+        "limit": 2,
+        "mill": "0xb5faca6165488ad5134613cbf887174dc69bc97d",
+        "owner": "0xde8ab4a889169f9d2c8bb3aed805671a32b56706",
+        "plan": [
+          "1001",
+          "1100",
+          "0110",
+          "0011"
+        ],
+        "state": "READY"
+      },
+      "verified": true
+    },
+    "approveTwill": {
+      "method": "release",
+      "args": [
+        "0xde8ab4a889169f9d2c8bb3aed805671a32b56706/3",
+        "1001 1100 0110 0011"
+      ],
+      "sender": "0xb5faca6165488ad5134613cbf887174dc69bc97d",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x5f89156e157c2cfc62aeab3a6cd6183c7d3b9f98929f1b8b04cce62670d966a5",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "faults": [],
+        "instructions": [
+          "Lift shafts one and four.",
+          "Lift shafts one and two.",
+          "Lift shafts two and three.",
+          "Lift shafts three and four."
+        ],
+        "key": "0xde8ab4a889169f9d2c8bb3aed805671a32b56706/3",
+        "limit": 2,
+        "mill": "0xb5faca6165488ad5134613cbf887174dc69bc97d",
+        "owner": "0xde8ab4a889169f9d2c8bb3aed805671a32b56706",
+        "plan": [
+          "1001",
+          "1100",
+          "0110",
+          "0011"
+        ],
+        "state": "RELEASED"
+      },
+      "verified": true
+    },
+    "pattern4": {
+      "method": "inspect_draft",
+      "args": [
+        4,
+        "0xb5faca6165488ad5134613cbf887174dc69bc97d",
+        4,
+        "Lift only shaft one.\nLift shafts one and two."
+      ],
+      "sender": "0xde8ab4a889169f9d2c8bb3aed805671a32b56706",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x1b099e55d6464d9f3bb5b8717ee56ff2b0d03ceacadfb502d46f4fd141d96bde",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "faults": [
+          {
+            "axis": "end",
+            "length": 0,
+            "lifted": "1",
+            "line": 1,
+            "start": 1,
+            "wraps": true
+          },
+          {
+            "axis": "end",
+            "length": 0,
+            "lifted": "0",
+            "line": 3,
+            "start": 1,
+            "wraps": true
+          },
+          {
+            "axis": "end",
+            "length": 0,
+            "lifted": "0",
+            "line": 4,
+            "start": 1,
+            "wraps": true
+          }
+        ],
+        "instructions": [
+          "Lift only shaft one.",
+          "Lift shafts one and two."
+        ],
+        "key": "0xde8ab4a889169f9d2c8bb3aed805671a32b56706/4",
+        "limit": 4,
+        "mill": "0xb5faca6165488ad5134613cbf887174dc69bc97d",
+        "owner": "0xde8ab4a889169f9d2c8bb3aed805671a32b56706",
+        "plan": [
+          "1000",
+          "1100"
+        ],
+        "state": "BLOCKED"
+      },
+      "verified": true
+    }
+  },
+  "faucet": {
+    "0xde8ab4a889169f9d2c8bb3aed805671a32b56706": "0x7007d5b0a103d1f0991b716ca5c8d5b6933d1968041b70d01fd97f6b85187990",
+    "0xb5faca6165488ad5134613cbf887174dc69bc97d": "0xc16aab8b8945e77fdd17a1c1debcf1d153be967850f1a66d02e9f628fd94e6cc"
+  },
+  "address": "0xe5CA92560Ef1D21138e55400aBDD080E41065FdF"
+}
